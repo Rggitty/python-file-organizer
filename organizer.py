@@ -1,10 +1,8 @@
 import os
 import shutil
 
-# Folder to organize
 source_folder = input("Enter the folder path to organize: ")
 
-# File type categories
 file_types = {
     "Images": [".jpg", ".png", ".jpeg", ".gif"],
     "Documents": [".pdf", ".docx", ".txt"],
